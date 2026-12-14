@@ -1,0 +1,56 @@
+[
+ {
+  "threshold": null,
+  "entities": 2483,
+  "shared": 241,
+  "right": 0,
+  "wrong": 0,
+  "missed": 96,
+  "new": 306
+ },
+ {
+  "threshold": 0.0,
+  "entities": 52,
+  "shared": 51,
+  "right": 37,
+  "wrong": 364,
+  "missed": 0,
+  "new": 1
+ },
+ {
+  "threshold": 0.5,
+  "entities": 2184,
+  "shared": 405,
+  "right": 79,
+  "wrong": 15,
+  "missed": 13,
+  "new": 295
+ },
+ {
+  "threshold": 0.7,
+  "entities": 2218,
+  "shared": 388,
+  "right": 75,
+  "wrong": 9,
+  "missed": 19,
+  "new": 299
+ },
+ {
+  "threshold": 0.85,
+  "entities": 2246,
+  "shared": 372,
+  "right": 71,
+  "wrong": 5,
+  "missed": 25,
+  "new": 301
+ },
+ {
+  "threshold": 0.95,
+  "entities": 2356,
+  "shared": 311,
+  "right": 45,
+  "wrong": 0,
+  "missed": 51,
+  "new": 306
+ }
+]

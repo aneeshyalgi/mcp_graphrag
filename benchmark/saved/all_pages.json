@@ -1,0 +1,12 @@
+{
+ "pages": 6221,
+ "build_seconds": 40.1,
+ "megabytes": 59,
+ "start_ladybugdb": 0.0287,
+ "start_networkx": 0.9296,
+ "right_page_first": 94,
+ "right_page_found": 155,
+ "search_ladybugdb": 0.021310000000000003,
+ "search_networkx": 0.41525999999999996,
+ "same_pages": 20
+}

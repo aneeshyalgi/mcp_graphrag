@@ -1,0 +1,766 @@
+[
+ {
+  "question": "What can I do in my site's dashboard?",
+  "no_facts": {
+   "answer": "Your site’s dashboard lets you open the Wix Editor and access your Site History. The available help pages cover these dashboard options, but not a complete list of dashboard features. [Source: https://support.wix.com/en/article/wix-editor-getting-started-with-the-wix-editor] [Source: https://support.wix.com/en/article/viewing-and-managing-your-site-history]\n\n- **Edit your site:** Click **Edit Site** next to your site’s name to open the Wix Editor, where you can customize your site. [Source: https://support.wix.com/en/article/wix-editor-getting-started-with-the-wix-editor]\n- **Review or restore earlier versions:**\n  1. Go to **Site & App** in your dashboard.\n  2. Scroll down and click **Site History**.\n\n  You can see when changes were made and who made them, or restore a previous version. Restoring reverts changes made after that version, though some elements are not affected. [Source: https://support.wix.com/en/article/viewing-and-managing-your-site-history]",
+   "pages": [
+    "https://support.wix.com/en/article/wix-editor-getting-started-with-the-wix-editor",
+    "https://support.wix.com/en/article/viewing-and-managing-your-site-history",
+    "https://support.wix.com/en/article/wix-editor-saving-previewing-and-publishing-your-site",
+    "https://support.wix.com/en/article/wix-editor-deleting-something-from-your-site"
+   ],
+   "facts": 0,
+   "facts_from": []
+  },
+  "before": {
+   "answer": "Your site's dashboard is where you manage your site’s content, business tools, settings, and reports. You can also open the Wix Editor from there to change your site’s design. [Source: https://support.wix.com/en/article/wix-editor-getting-started-with-the-wix-editor] [Source: https://support.wix.com/en/article/roles-permissions-overview] [Source: https://support.wix.com/en/article/scheduling-wix-analytics-report-emails]\n\nDepending on the features you use, you can:\n\n- **Manage content:** Write blog posts and manage CMS collection content. [Source: https://support.wix.com/en/article/wix-blog-adding-and-setting-up-your-blog] [Source: https://support.wix.com/en/article/cms-formerly-content-manager-managing-your-collections]\n- **Run your business:** Manage booking services, store inventory, payments, and invoices. [Source: https://support.wix.com/en/article/about-service-categories-in-wix-bookings] [Source: https://support.wix.com/en/article/wix-stores-updating-inventory] [Source: https://support.wix.com/en/article/getting-an-overview-of-your-transactions] [Source: https://support.wix.com/en/article/wix-stores-creating-invoices-for-store-orders]\n- **Manage marketing:** Access Email Marketing, Automations, and Google Ads with Wix campaigns. [Source: https://support.wix.com/en/article/email-marketing-upgrading-your-email-marketing-plan] [Source: https://support.wix.com/en/article/wix-forms-creating-automated-responses-for-form-submissions] [Source: https://support.wix.com/en/article/google-ads-with-wix-creating-multiple-campaigns]\n- **Review performance and access:** View reports under **Analytics → All Reports**, and access **Roles and Permissions** from **Settings**. [Source: https://support.wix.com/en/article/scheduling-wix-analytics-report-emails] [Source: https://support.wix.com/en/article/roles-permissions-overview]\n- **Review or restore your site:** Access **Site History** to view saved versions, see who made changes, or restore an earlier version. [Source: https://support.wix.com/en/article/viewing-and-managing-your-site-history]\n\nTo edit your site’s pages and design, click **Edit Site** next to your site’s name in the dashboard. [Source: https://support.wix.com/en/article/wix-editor-getting-started-with-the-wix-editor]",
+   "pages": [
+    "https://support.wix.com/en/article/wix-editor-getting-started-with-the-wix-editor",
+    "https://support.wix.com/en/article/viewing-and-managing-your-site-history",
+    "https://support.wix.com/en/article/wix-editor-saving-previewing-and-publishing-your-site",
+    "https://support.wix.com/en/article/wix-editor-deleting-something-from-your-site"
+   ],
+   "facts": 25,
+   "facts_from": [
+    "https://support.wix.com/en/article/about-service-categories-in-wix-bookings",
+    "https://support.wix.com/en/article/roles-permissions-overview",
+    "https://support.wix.com/en/article/duplicating-your-site-1472847",
+    "https://support.wix.com/en/article/wix-blog-adding-and-setting-up-your-blog",
+    "https://support.wix.com/en/article/getting-an-overview-of-your-transactions",
+    "https://support.wix.com/en/article/email-marketing-upgrading-your-email-marketing-plan",
+    "https://support.wix.com/en/article/cms-formerly-content-manager-managing-your-collections",
+    "https://support.wix.com/en/article/wix-stores-changing-the-order-of-products-in-a-category",
+    "https://support.wix.com/en/article/cms-formerly-content-manager-deleting-items-in-a-collection",
+    "https://support.wix.com/en/article/wix-bookings-customizing-booking-form-fields",
+    "https://support.wix.com/en/article/cms-mirroring-the-order-of-items-in-your-collection-to-your-sites-connected-elements",
+    "https://support.wix.com/en/article/pricing-plans-allowing-guest-checkout-on-your-site",
+    "https://support.wix.com/en/article/scheduling-wix-analytics-report-emails",
+    "https://support.wix.com/en/article/adding-policies-terms-conditions-to-your-sites-footer",
+    "https://support.wix.com/en/article/wix-stores-customizing-your-product-page",
+    "https://support.wix.com/en/article/updating-your-wix-payments-account-settings",
+    "https://support.wix.com/en/article/wix-bookings-managing-your-outbound-client-emails",
+    "https://support.wix.com/en/article/wix-forms-creating-automated-responses-for-form-submissions",
+    "https://support.wix.com/en/article/wix-stores-adding-and-setting-up-google-merchant-solutions",
+    "https://support.wix.com/en/article/wix-stores-updating-inventory",
+    "https://support.wix.com/en/article/upgrading-universal-analytics-to-google-analytics-4-ga4",
+    "https://support.wix.com/en/article/pricing-plans-creating-a-free-plan",
+    "https://support.wix.com/en/article/wix-stores-creating-invoices-for-store-orders",
+    "https://support.wix.com/en/article/google-ads-with-wix-creating-multiple-campaigns"
+   ]
+  },
+  "now": {
+   "answer": "Your site’s dashboard lets you manage your site’s content, business tools, settings, and activity. It’s also where you can open the Wix Editor: click **Edit Site** next to your site’s name to change your site’s design and layout. [Source: https://support.wix.com/en/article/wix-editor-getting-started-with-the-wix-editor]\n\nDepending on the features you use, you can:\n\n- **Manage content:** Write blog posts and manage CMS collection content. [Source: https://support.wix.com/en/article/wix-blog-adding-and-setting-up-your-blog] [Source: https://support.wix.com/en/article/cms-formerly-content-manager-managing-your-collections]\n- **Run your business:** Manage booking services, view and manage payments, and manage site members. [Source: https://support.wix.com/en/article/about-service-categories-in-wix-bookings] [Source: https://support.wix.com/en/article/getting-an-overview-of-your-transactions] [Source: https://support.wix.com/en/article/site-members-deleting-your-members-area]\n- **Manage marketing and analytics:** Access Email Marketing, manage Google Ads campaigns, and find **All Reports** under **Analytics**. [Source: https://support.wix.com/en/article/email-marketing-upgrading-your-email-marketing-plan] [Source: https://support.wix.com/en/article/about-marketing-integrations] [Source: https://support.wix.com/en/article/scheduling-wix-analytics-report-emails]\n- **Control access:** Open Roles and Permissions from **Settings**. [Source: https://support.wix.com/en/article/roles-permissions-overview]\n- **Review or restore site versions:** Go to **Site & App**, then scroll down and click **Site History** to see saved and published versions and who made changes. [Source: https://support.wix.com/en/article/viewing-and-managing-your-site-history]\n- **Manage the site itself:** Duplicate your site, check its status, or unpublish it. [Source: https://support.wix.com/en/article/duplicating-your-site-1472847] [Source: https://support.wix.com/en/article/wix-editor-unpublishing-your-site]",
+   "pages": [
+    "https://support.wix.com/en/article/wix-editor-getting-started-with-the-wix-editor",
+    "https://support.wix.com/en/article/viewing-and-managing-your-site-history",
+    "https://support.wix.com/en/article/wix-editor-saving-previewing-and-publishing-your-site",
+    "https://support.wix.com/en/article/wix-editor-deleting-something-from-your-site"
+   ],
+   "facts": 25,
+   "facts_from": [
+    "https://support.wix.com/en/article/about-service-categories-in-wix-bookings",
+    "https://support.wix.com/en/article/roles-permissions-overview",
+    "https://support.wix.com/en/article/duplicating-your-site-1472847",
+    "https://support.wix.com/en/article/wix-blog-adding-and-setting-up-your-blog",
+    "https://support.wix.com/en/article/getting-an-overview-of-your-transactions",
+    "https://support.wix.com/en/article/managing-multiple-sites-under-one-account",
+    "https://support.wix.com/en/article/wix-editor-unpublishing-your-site",
+    "https://support.wix.com/en/article/email-marketing-upgrading-your-email-marketing-plan",
+    "https://support.wix.com/en/article/about-marketing-integrations",
+    "https://support.wix.com/en/article/cms-formerly-content-manager-managing-your-collections",
+    "https://support.wix.com/en/article/site-members-deleting-your-members-area",
+    "https://support.wix.com/en/article/wix-stores-changing-the-order-of-products-in-a-category",
+    "https://support.wix.com/en/article/cms-formerly-content-manager-deleting-items-in-a-collection",
+    "https://support.wix.com/en/article/wix-bookings-customizing-booking-form-fields",
+    "https://support.wix.com/en/article/pricing-plans-allowing-guest-checkout-on-your-site",
+    "https://support.wix.com/en/article/scheduling-wix-analytics-report-emails",
+    "https://support.wix.com/en/article/wix-retail-pos-using-wix-payments-as-your-payment-provider",
+    "https://support.wix.com/en/article/adding-policies-terms-conditions-to-your-sites-footer",
+    "https://support.wix.com/en/article/wix-invoices-managing-your-invoices-in-the-wix-owner-app",
+    "https://support.wix.com/en/article/wix-stores-customizing-your-product-page",
+    "https://support.wix.com/en/article/updating-your-wix-payments-account-settings",
+    "https://support.wix.com/en/article/wix-bookings-managing-your-outbound-client-emails"
+   ]
+  },
+  "question_only": {
+   "facts_from": [
+    "https://support.wix.com/en/article/about-service-categories-in-wix-bookings",
+    "https://support.wix.com/en/article/roles-permissions-overview",
+    "https://support.wix.com/en/article/duplicating-your-site-1472847",
+    "https://support.wix.com/en/article/wix-blog-adding-and-setting-up-your-blog",
+    "https://support.wix.com/en/article/getting-an-overview-of-your-transactions",
+    "https://support.wix.com/en/article/managing-multiple-sites-under-one-account",
+    "https://support.wix.com/en/article/wix-editor-unpublishing-your-site",
+    "https://support.wix.com/en/article/email-marketing-upgrading-your-email-marketing-plan",
+    "https://support.wix.com/en/article/about-marketing-integrations",
+    "https://support.wix.com/en/article/cms-formerly-content-manager-managing-your-collections",
+    "https://support.wix.com/en/article/site-members-deleting-your-members-area",
+    "https://support.wix.com/en/article/wix-stores-changing-the-order-of-products-in-a-category",
+    "https://support.wix.com/en/article/cms-formerly-content-manager-deleting-items-in-a-collection",
+    "https://support.wix.com/en/article/wix-bookings-customizing-booking-form-fields",
+    "https://support.wix.com/en/article/cms-mirroring-the-order-of-items-in-your-collection-to-your-sites-connected-elements",
+    "https://support.wix.com/en/article/pricing-plans-allowing-guest-checkout-on-your-site",
+    "https://support.wix.com/en/article/scheduling-wix-analytics-report-emails",
+    "https://support.wix.com/en/article/wix-retail-pos-using-wix-payments-as-your-payment-provider",
+    "https://support.wix.com/en/article/adding-policies-terms-conditions-to-your-sites-footer",
+    "https://support.wix.com/en/article/wix-invoices-managing-your-invoices-in-the-wix-owner-app",
+    "https://support.wix.com/en/article/wix-stores-customizing-your-product-page",
+    "https://support.wix.com/en/article/updating-your-wix-payments-account-settings"
+   ]
+  }
+ },
+ {
+  "question": "What can I do in the Wix Editor?",
+  "no_facts": {
+   "answer": "The Wix Editor lets you build and customize your website—add content, change its design, and preview and publish your changes. You can also keep editing your site after it’s published. [Source: https://support.wix.com/en/article/wix-editor-getting-started-with-the-wix-editor]\n\nYou can:\n- **Add and customize elements** such as text, images, shapes, strips, and galleries.\n- **Style your site** with colors, text themes, page backgrounds, and page transitions.\n- **Design for mobile** using the mobile Editor, including hiding elements and adding mobile-only content.\n- **Save, preview, and publish** your work. Saved changes won’t appear on your live site until you click **Publish**. [Source: https://support.wix.com/en/article/wix-editor-getting-started-with-the-wix-editor]\n- **Customize page sections** by changing their backgrounds and height, adding scroll effects, and using shape dividers. [Source: https://support.wix.com/en/article/wix-editor-customizing-your-sections]\n\nTo get started:\n1. Go to your site’s dashboard.\n2. Click **Edit Site** next to your site’s name.\n\nYou’ll need an internet connection—the Editor doesn’t work offline. [Source: https://support.wix.com/en/article/wix-editor-getting-started-with-the-wix-editor]",
+   "pages": [
+    "https://support.wix.com/en/article/wix-editor-getting-started-with-the-wix-editor",
+    "https://support.wix.com/en/article/wix-editor-adding-and-deleting-elements",
+    "https://support.wix.com/en/article/getting-started-with-wix",
+    "https://support.wix.com/en/article/wix-editor-customizing-your-sections"
+   ],
+   "facts": 0,
+   "facts_from": []
+  },
+  "before": {
+   "answer": "The **Wix Editor** lets you build and customize your website—add content, change its design, and preview and publish your changes. You can keep editing your site even after it’s published. [Source: https://support.wix.com/en/article/wix-editor-getting-started-with-the-wix-editor]\n\nHere’s what you can do:\n\n- **Add and customize elements:** Add images, text, shapes, strips, galleries, and more, then adjust their settings, design, layout, or animation. [Source: https://support.wix.com/en/article/wix-editor-getting-started-with-the-wix-editor]\n- **Style your site:** Choose site-wide colors and text styles, set page backgrounds, and add page transitions using **Site Design**. [Source: https://support.wix.com/en/article/wix-editor-getting-started-with-the-wix-editor]\n- **Customize page sections:** Change section backgrounds and height, add elements, and apply background scroll effects or shape dividers. [Source: https://support.wix.com/en/article/wix-editor-customizing-your-sections]\n- **Adjust the mobile experience:** Use the mobile Editor to hide pages and elements or add mobile-only elements. [Source: https://support.wix.com/en/article/wix-editor-getting-started-with-the-wix-editor]\n- **Save, preview, and publish:** Check how your site looks before going live. Saved changes won’t appear on your live site until you click **Publish**. [Source: https://support.wix.com/en/article/wix-editor-getting-started-with-the-wix-editor]\n\nTo get started:\n1. Go to your site’s dashboard.\n2. Click **Edit Site** next to your site’s name.\n\nYou’ll need an internet connection—the Editor doesn’t work offline. [Source: https://support.wix.com/en/article/wix-editor-getting-started-with-the-wix-editor]",
+   "pages": [
+    "https://support.wix.com/en/article/wix-editor-getting-started-with-the-wix-editor",
+    "https://support.wix.com/en/article/wix-editor-adding-and-deleting-elements",
+    "https://support.wix.com/en/article/getting-started-with-wix",
+    "https://support.wix.com/en/article/wix-editor-customizing-your-sections"
+   ],
+   "facts": 25,
+   "facts_from": [
+    "https://support.wix.com/en/article/wix-editor-using-the-editor-toolbar-to-adjust-elements",
+    "https://support.wix.com/en/article/wix-editor-editing-and-customizing-images",
+    "https://support.wix.com/en/article/wix-editor-using-the-layers-panel",
+    "https://support.wix.com/en/article/wix-editor-publishing-your-site",
+    "https://support.wix.com/en/article/wix-editor-adding-and-setting-up-advanced-menus",
+    "https://support.wix.com/en/article/wix-editor-adding-and-setting-up-a-text-icon-button",
+    "https://support.wix.com/en/article/wix-editor-request-responsive-sites",
+    "https://support.wix.com/en/article/wix-editor-changing-your-text-font",
+    "https://support.wix.com/en/article/wix-editor-using-undo-and-redo",
+    "https://support.wix.com/en/article/wix-editor-deleting-something-from-your-site",
+    "https://support.wix.com/en/article/wix-editor-saving-previewing-and-publishing-your-site"
+   ]
+  },
+  "now": {
+   "answer": "The **Wix Editor** lets you build and edit your website, customize its design and content, and preview and publish your changes—even after your site is live. [Source: https://support.wix.com/en/article/wix-editor-getting-started-with-the-wix-editor]\n\nYou can:\n- **Add and customize elements** such as text, images, shapes, strips, and galleries.\n- **Style your site** with coordinated colors and text styles, page backgrounds, and page transitions.\n- **Customize elements** using options such as **Settings**, **Design**, **Layout**, and **Animate**.\n- **Design the mobile experience** by hiding pages or elements and adding mobile-only elements.\n- **Save, preview, and publish** your work. Saved changes only appear on your live site when you click **Publish**.  \n[Source: https://support.wix.com/en/article/wix-editor-getting-started-with-the-wix-editor]\n\nYou can also customize page sections with image or video backgrounds, adjust their height, and add background scroll effects and shape dividers. [Source: https://support.wix.com/en/article/wix-editor-customizing-your-sections]\n\nTo get started:\n1. Go to your site's dashboard.\n2. Click **Edit Site** next to your site's name.\n\nYou’ll need an internet connection—the Wix Editor cannot be used offline. [Source: https://support.wix.com/en/article/wix-editor-getting-started-with-the-wix-editor]",
+   "pages": [
+    "https://support.wix.com/en/article/wix-editor-getting-started-with-the-wix-editor",
+    "https://support.wix.com/en/article/wix-editor-adding-and-deleting-elements",
+    "https://support.wix.com/en/article/getting-started-with-wix",
+    "https://support.wix.com/en/article/wix-editor-customizing-your-sections"
+   ],
+   "facts": 25,
+   "facts_from": [
+    "https://support.wix.com/en/article/wix-editor-using-the-editor-toolbar-to-adjust-elements",
+    "https://support.wix.com/en/article/wix-editor-editing-and-customizing-images",
+    "https://support.wix.com/en/article/wix-editor-using-the-layers-panel",
+    "https://support.wix.com/en/article/wix-editor-publishing-your-site",
+    "https://support.wix.com/en/article/wix-editor-adding-and-setting-up-advanced-menus",
+    "https://support.wix.com/en/article/wix-editor-adding-and-setting-up-a-text-icon-button",
+    "https://support.wix.com/en/article/wix-editor-request-responsive-sites",
+    "https://support.wix.com/en/article/wix-editor-changing-your-text-font",
+    "https://support.wix.com/en/article/wix-editor-using-undo-and-redo",
+    "https://support.wix.com/en/article/wix-editor-deleting-something-from-your-site",
+    "https://support.wix.com/en/article/wix-editor-saving-previewing-and-publishing-your-site"
+   ]
+  },
+  "question_only": {
+   "facts_from": [
+    "https://support.wix.com/en/article/wix-editor-using-the-editor-toolbar-to-adjust-elements",
+    "https://support.wix.com/en/article/wix-editor-editing-and-customizing-images",
+    "https://support.wix.com/en/article/wix-editor-using-the-layers-panel",
+    "https://support.wix.com/en/article/wix-editor-publishing-your-site",
+    "https://support.wix.com/en/article/wix-editor-adding-and-setting-up-advanced-menus",
+    "https://support.wix.com/en/article/wix-editor-adding-and-setting-up-a-text-icon-button",
+    "https://support.wix.com/en/article/wix-editor-request-responsive-sites",
+    "https://support.wix.com/en/article/wix-editor-changing-your-text-font",
+    "https://support.wix.com/en/article/wix-editor-using-undo-and-redo",
+    "https://support.wix.com/en/article/wix-editor-deleting-something-from-your-site",
+    "https://support.wix.com/en/article/wix-editor-saving-previewing-and-publishing-your-site"
+   ]
+  }
+ },
+ {
+  "question": "What can I do with Wix Stores?",
+  "no_facts": {
+   "answer": "Wix Stores lets you build and customize an online store, sell physical or digital products, accept secure payments, and manage orders and inventory. You can also expand your range with dropshipping or print-on-demand products. [Source: https://support.wix.com/en/article/wix-stores-about-wix-stores]\n\nWith Wix Stores, you can:\n- **Customize your storefront:** Add product galleries, filters, sorting, Quick View, and related products.\n- **Encourage repeat purchases:** Offer wishlists, customer account pages, gift cards, loyalty rewards, reviews, discounts, and coupons.\n- **Set up fulfillment:** Offer shipping, local delivery, store pickup, or delivery to pickup points.\n- **Manage sales:** Track inventory, add tracking numbers, print packing slips, and cancel or refund orders.\n- **Reach more shoppers:** Sell through channels such as Google, eBay, Facebook, and Amazon. [Source: https://support.wix.com/en/article/wix-stores-about-wix-stores]\n\nYou can start building for free, but you need a Premium plan that supports accepting payments to take payments through your site. [Source: https://support.wix.com/en/article/getting-started-with-wix]",
+   "pages": [
+    "https://support.wix.com/en/article/wix-stores-about-wix-stores",
+    "https://support.wix.com/en/article/wix-stores-adding-and-setting-up-a-wishlist",
+    "https://support.wix.com/en/article/getting-started-with-wix",
+    "https://support.wix.com/en/article/wix-stores-adding-and-setting-up-google-merchant-solutions"
+   ],
+   "facts": 0,
+   "facts_from": []
+  },
+  "before": {
+   "answer": "Wix Stores lets you build and customize an online store, sell physical or digital products, and manage orders and inventory. You can also expand into dropshipping and sell through multiple sales channels. [Source: https://support.wix.com/en/article/wix-stores-about-wix-stores]\n\nWith Wix Stores, you can:\n\n- **Create your catalog:** Add physical or digital products, product images and videos, and gift cards.\n- **Sell without holding stock:** Connect dropshipping or print-on-demand services such as Modalyst, Spocket, Printful, or Printify.\n- **Customize your storefront:** Add product galleries, filters, sorting, Quick View, related products, and a **Buy Now** button.\n- **Encourage repeat purchases:** Offer wishlists, customer account pages, loyalty rewards, reviews, discounts, and coupons.\n- **Set up checkout and fulfillment:** Choose payment providers, shipping rates, local delivery, pickup, and automated tax calculation with Avalara.\n- **Manage sales:** Track inventory, fulfill orders, add tracking numbers, print packing slips, and cancel or refund orders.\n- **Reach more shoppers:** Sell on Google, eBay, Facebook, and Amazon. [Source: https://support.wix.com/en/article/wix-stores-about-wix-stores]\n\nYou can start building for free, but you need a Premium plan that supports accepting payments to take payments through your site. Available payment providers depend on your location. [Source: https://support.wix.com/en/article/getting-started-with-wix]",
+   "pages": [
+    "https://support.wix.com/en/article/wix-stores-about-wix-stores",
+    "https://support.wix.com/en/article/wix-stores-adding-and-setting-up-a-wishlist",
+    "https://support.wix.com/en/article/getting-started-with-wix",
+    "https://support.wix.com/en/article/wix-stores-adding-and-setting-up-google-merchant-solutions"
+   ],
+   "facts": 25,
+   "facts_from": [
+    "https://support.wix.com/en/article/wix-stores-creating-popular-store-discounts",
+    "https://support.wix.com/en/article/wix-stores-limits-recommended-guidelines",
+    "https://support.wix.com/en/article/wix-stores-managing-inventory-using-the-wix-app",
+    "https://support.wix.com/en/article/wix-stores-adding-and-customizing-product-options",
+    "https://support.wix.com/en/article/wix-stores-customizing-your-product-page",
+    "https://support.wix.com/en/article/accepting-payments-an-overview",
+    "https://support.wix.com/en/article/previewing-the-checkout-process-1420066",
+    "https://support.wix.com/en/article/customizing-the-checkout-page",
+    "https://support.wix.com/en/article/wix-stores-setting-up-a-flat-rate-shipping-rule",
+    "https://support.wix.com/en/article/wix-stores-setting-up-free-shipping-above-a-set-price",
+    "https://support.wix.com/en/article/wix-stores-request-restoring-deleted-products",
+    "https://support.wix.com/en/article/wix-mobile-pos-printing-receipts"
+   ]
+  },
+  "now": {
+   "answer": "Wix Stores lets you build and customize an online store, sell physical or digital products, accept secure payments, and manage orders and inventory. You can also sell dropshipping and print-on-demand products without storing or shipping them yourself. [Source: https://support.wix.com/en/article/wix-stores-about-wix-stores]\n\nWith Wix Stores, you can:\n- **Customize your storefront:** Add product galleries, filters, sorting, Quick View, and related products.\n- **Encourage repeat purchases:** Offer wishlists, customer account pages, gift cards, loyalty rewards, discounts, and coupons.\n- **Set up fulfillment:** Offer shipping, local delivery, and pickup, and use Avalara to automate tax calculations.\n- **Manage orders:** Track inventory, add shipment tracking numbers, print packing slips, and cancel or refund orders.\n- **Sell across channels:** Expand to Google, eBay, Facebook, and Amazon. [Source: https://support.wix.com/en/article/wix-stores-about-wix-stores]\n\nYou can start building for free, but you need a Premium plan that supports accepting payments to take payments on your site. Available payment providers depend on your location. [Source: https://support.wix.com/en/article/getting-started-with-wix]",
+   "pages": [
+    "https://support.wix.com/en/article/wix-stores-about-wix-stores",
+    "https://support.wix.com/en/article/wix-stores-adding-and-setting-up-a-wishlist",
+    "https://support.wix.com/en/article/getting-started-with-wix",
+    "https://support.wix.com/en/article/wix-stores-adding-and-setting-up-google-merchant-solutions"
+   ],
+   "facts": 25,
+   "facts_from": [
+    "https://support.wix.com/en/article/wix-stores-creating-popular-store-discounts",
+    "https://support.wix.com/en/article/wix-stores-limits-recommended-guidelines",
+    "https://support.wix.com/en/article/wix-stores-managing-inventory-using-the-wix-app",
+    "https://support.wix.com/en/article/wix-stores-adding-and-customizing-product-options",
+    "https://support.wix.com/en/article/wix-stores-customizing-your-product-page",
+    "https://support.wix.com/en/article/accepting-payments-an-overview",
+    "https://support.wix.com/en/article/previewing-the-checkout-process-1420066",
+    "https://support.wix.com/en/article/customizing-the-checkout-page",
+    "https://support.wix.com/en/article/wix-stores-setting-up-a-flat-rate-shipping-rule",
+    "https://support.wix.com/en/article/wix-stores-setting-up-free-shipping-above-a-set-price",
+    "https://support.wix.com/en/article/wix-stores-request-restoring-deleted-products",
+    "https://support.wix.com/en/article/wix-mobile-pos-printing-receipts"
+   ]
+  },
+  "question_only": {
+   "facts_from": [
+    "https://support.wix.com/en/article/wix-stores-creating-popular-store-discounts",
+    "https://support.wix.com/en/article/wix-stores-limits-recommended-guidelines",
+    "https://support.wix.com/en/article/wix-stores-managing-inventory-using-the-wix-app",
+    "https://support.wix.com/en/article/wix-stores-adding-and-customizing-product-options",
+    "https://support.wix.com/en/article/wix-stores-customizing-your-product-page",
+    "https://support.wix.com/en/article/accepting-payments-an-overview",
+    "https://support.wix.com/en/article/previewing-the-checkout-process-1420066",
+    "https://support.wix.com/en/article/customizing-the-checkout-page",
+    "https://support.wix.com/en/article/wix-stores-setting-up-a-flat-rate-shipping-rule",
+    "https://support.wix.com/en/article/wix-stores-setting-up-free-shipping-above-a-set-price",
+    "https://support.wix.com/en/article/wix-stores-request-restoring-deleted-products",
+    "https://support.wix.com/en/article/wix-mobile-pos-printing-receipts"
+   ]
+  }
+ },
+ {
+  "question": "What can I do with Wix Payments?",
+  "no_facts": {
+   "answer": "Wix Payments is Wix’s built-in payment provider: you can accept payments and manage them alongside your orders and bookings, without a third-party payment gateway. [Source: https://support.wix.com/en/article/about-wix-payments]\n\nWith Wix Payments, you can:\n- Accept major credit and debit cards, Apple Pay, Google Pay, and alternative methods such as Affirm, Afterpay, iDEAL and Pay Now by Klarna, depending on your location.\n- Manage payouts, refunds and chargebacks in one dashboard.\n- Choose daily, weekly or monthly payouts once your account setup is complete.\n- Access dedicated customer support. [Source: https://support.wix.com/en/article/about-wix-payments]\n\nYou’ll need a **Premium or Studio plan that supports payments**, and Wix Payments must be available in your country. Transaction fees apply. [Source: https://support.wix.com/en/article/accepting-payments-an-overview] [Source: https://support.wix.com/en/article/about-wix-payments]\n\nTo get started:\n1. Go to **Accept Payments** in your site's dashboard.\n2. Select **Accept Credit/Debit Cards with Wix**. [Source: https://support.wix.com/en/article/about-wix-payments]",
+   "pages": [
+    "https://support.wix.com/en/article/about-wix-payments",
+    "https://support.wix.com/en/article/accepting-payments-an-overview",
+    "https://support.wix.com/en/article/connecting-paypal-as-a-payment-provider",
+    "https://support.wix.com/en/article/getting-an-overview-of-your-transactions"
+   ],
+   "facts": 0,
+   "facts_from": []
+  },
+  "before": {
+   "answer": "Wix Payments is Wix’s built-in payment provider: you can accept payments and manage payments, payouts, refunds, and chargebacks from one dashboard, without a third-party payment gateway. Availability and payment methods depend on your country. [Source: https://support.wix.com/en/article/about-wix-payments]\n\nWith Wix Payments, you can:\n- **Accept major credit and debit cards**, Apple Pay, Google Pay, and location-dependent options such as Affirm, Afterpay, iDEAL, and Pay Now by Klarna.\n- **Receive payouts** on a daily, weekly, or monthly schedule.\n- **Get dedicated customer support** 24 hours a day.  \n[Source: https://support.wix.com/en/article/about-wix-payments]\n- **Issue full or partial refunds**. Once initiated, refunds cannot be canceled or reversed. [Source: https://support.wix.com/en/article/refunding-customers-in-wix-payments]\n\nTo accept payments, you first need a **Premium or Studio plan that supports payments**. [Source: https://support.wix.com/en/article/accepting-payments-an-overview]\n\nTo get started, if Wix Payments is available in your country:\n1. Go to **Accept Payments** in your site's dashboard.\n2. Select **Accept Credit/Debit Cards with Wix**.  \n[Source: https://support.wix.com/en/article/about-wix-payments]",
+   "pages": [
+    "https://support.wix.com/en/article/about-wix-payments",
+    "https://support.wix.com/en/article/accepting-payments-an-overview",
+    "https://support.wix.com/en/article/connecting-paypal-as-a-payment-provider",
+    "https://support.wix.com/en/article/getting-an-overview-of-your-transactions"
+   ],
+   "facts": 25,
+   "facts_from": [
+    "https://support.wix.com/en/article/wix-retail-pos-using-wix-payments-as-your-payment-provider",
+    "https://support.wix.com/en/article/changing-your-payment-provider-for-accepting-credit-card-payments",
+    "https://support.wix.com/en/article/wix-payments-service-fees",
+    "https://support.wix.com/en/article/getting-started-with-wix",
+    "https://support.wix.com/en/article/completing-your-wix-payments-account-setup",
+    "https://support.wix.com/en/article/refunding-customers-in-wix-payments",
+    "https://support.wix.com/en/article/receiving-your-payouts-from-wix-payments",
+    "https://support.wix.com/en/article/customizing-the-checkout-page",
+    "https://support.wix.com/en/article/adding-funds-to-cover-refunds-in-your-wix-payments-account"
+   ]
+  },
+  "now": {
+   "answer": "Wix Payments is Wix’s built-in payment provider: you can accept payments and manage payments, payouts, refunds, and chargebacks from one dashboard, without a third-party payment gateway. Availability and payment methods depend on your country. [Source: https://support.wix.com/en/article/about-wix-payments]\n\nWith Wix Payments, you can:\n- **Accept major credit and debit cards**, plus options such as Apple Pay, Google Pay, Affirm, Afterpay, iDEAL, and Pay Now by Klarna, depending on your location.\n- **Choose daily, weekly, or monthly payouts**. After payouts are sent, allow 3–5 business days for funds to appear in your bank account.\n- **Add other providers alongside it**, such as PayPal, for additional payment options.  \n[Source: https://support.wix.com/en/article/about-wix-payments]\n\nYou can also issue **full or partial refunds**. Once initiated, refunds cannot be canceled or reversed. [Source: https://support.wix.com/en/article/refunding-customers-in-wix-payments]\n\nTo accept payments, you need a **Premium or Studio plan that supports payments**. [Source: https://support.wix.com/en/article/accepting-payments-an-overview]\n\nTo get started:\n1. Go to **Accept Payments** in your site's dashboard.\n2. Select **Accept Credit/Debit Cards with Wix**.  \n[Source: https://support.wix.com/en/article/about-wix-payments]",
+   "pages": [
+    "https://support.wix.com/en/article/about-wix-payments",
+    "https://support.wix.com/en/article/accepting-payments-an-overview",
+    "https://support.wix.com/en/article/connecting-paypal-as-a-payment-provider",
+    "https://support.wix.com/en/article/getting-an-overview-of-your-transactions"
+   ],
+   "facts": 25,
+   "facts_from": [
+    "https://support.wix.com/en/article/wix-retail-pos-using-wix-payments-as-your-payment-provider",
+    "https://support.wix.com/en/article/changing-your-payment-provider-for-accepting-credit-card-payments",
+    "https://support.wix.com/en/article/wix-payments-service-fees",
+    "https://support.wix.com/en/article/getting-started-with-wix",
+    "https://support.wix.com/en/article/completing-your-wix-payments-account-setup",
+    "https://support.wix.com/en/article/refunding-customers-in-wix-payments",
+    "https://support.wix.com/en/article/receiving-your-payouts-from-wix-payments",
+    "https://support.wix.com/en/article/customizing-the-checkout-page",
+    "https://support.wix.com/en/article/adding-funds-to-cover-refunds-in-your-wix-payments-account",
+    "https://support.wix.com/en/article/receiving-your-first-payout-in-wix-payments",
+    "https://support.wix.com/en/article/wix-payments-verification-process",
+    "https://support.wix.com/en/article/updating-your-wix-payments-account-settings"
+   ]
+  },
+  "question_only": {
+   "facts_from": [
+    "https://support.wix.com/en/article/wix-retail-pos-using-wix-payments-as-your-payment-provider",
+    "https://support.wix.com/en/article/changing-your-payment-provider-for-accepting-credit-card-payments",
+    "https://support.wix.com/en/article/wix-payments-service-fees",
+    "https://support.wix.com/en/article/getting-started-with-wix",
+    "https://support.wix.com/en/article/completing-your-wix-payments-account-setup",
+    "https://support.wix.com/en/article/refunding-customers-in-wix-payments",
+    "https://support.wix.com/en/article/receiving-your-payouts-from-wix-payments",
+    "https://support.wix.com/en/article/customizing-the-checkout-page",
+    "https://support.wix.com/en/article/adding-funds-to-cover-refunds-in-your-wix-payments-account"
+   ]
+  }
+ },
+ {
+  "question": "What can I do in the Wix app?",
+  "no_facts": {
+   "answer": "The **Wix app** lets you manage your business on the go and communicate with your members from your mobile device. [Source: https://support.wix.com/en/article/getting-started-with-wix]\n\nYou can also manage **Wix Invoices**, including:\n- Review invoices and track paid, sent, and overdue totals.\n- Edit, duplicate, resend, or share invoices via a link.\n- Charge a customer’s credit card manually or use a card reader.\n- Record offline payments and void invoices.\n\nSome invoice tasks, such as printing or deleting an invoice, are only available from your dashboard. [Source: https://support.wix.com/en/article/wix-invoices-managing-your-invoices-in-the-wix-owner-app]",
+   "pages": [
+    "https://support.wix.com/en/article/getting-started-with-wix",
+    "https://support.wix.com/en/article/wix-invoices-managing-your-invoices-in-the-wix-owner-app",
+    "https://support.wix.com/en/article/wix-bookings-about-wix-bookings",
+    "https://support.wix.com/en/article/wix-editor-getting-started-with-the-wix-editor"
+   ],
+   "facts": 0,
+   "facts_from": []
+  },
+  "before": {
+   "answer": "The **Wix app** lets you manage your business on the go and communicate with your members from your mobile device. [Source: https://support.wix.com/en/article/getting-started-with-wix]\n\nYou can:\n- **Manage invoices:** Review, edit, duplicate, resend or share invoices, record payments, and charge customers’ cards. Printing and deleting invoices require your dashboard. [Source: https://support.wix.com/en/article/wix-invoices-managing-your-invoices-in-the-wix-owner-app]\n- **Manage your store:** Create product categories, add products to categories, and manage inventory for products and variants. [Source: https://support.wix.com/en/article/wix-stores-creating-and-managing-categories-using-the-wix-owner-app] [Source: https://support.wix.com/en/article/wix-stores-managing-inventory-using-the-wix-app]\n- **Manage staff availability:** Change staff members’ working hours for Wix Bookings. [Source: https://support.wix.com/en/article/wix-bookings-editing-your-staff-members-working-hours]\n- **Stay on top of messages:** Receive mobile notifications for new inbox or chat messages so you can respond on the go. [Source: https://support.wix.com/en/article/wix-inbox-managing-your-notification-settings]\n- **Issue refunds** from your Wix Payments account. [Source: https://support.wix.com/en/article/refunding-customers-in-wix-payments]\n- **Update content:** Edit your CMS collection content from your phone. [Source: https://support.wix.com/en/article/cms-formerly-content-manager-managing-your-collections]",
+   "pages": [
+    "https://support.wix.com/en/article/getting-started-with-wix",
+    "https://support.wix.com/en/article/wix-invoices-managing-your-invoices-in-the-wix-owner-app",
+    "https://support.wix.com/en/article/wix-bookings-about-wix-bookings",
+    "https://support.wix.com/en/article/wix-editor-getting-started-with-the-wix-editor"
+   ],
+   "facts": 14,
+   "facts_from": [
+    "https://support.wix.com/en/article/wix-stores-creating-and-managing-categories-using-the-wix-owner-app",
+    "https://support.wix.com/en/article/wix-stores-managing-inventory-using-the-wix-app",
+    "https://support.wix.com/en/article/wix-mobile-pos-setting-up-a-point-of-sale-with-square",
+    "https://support.wix.com/en/article/wix-inbox-managing-your-notification-settings",
+    "https://support.wix.com/en/article/pricing-plans-creating-a-free-plan",
+    "https://support.wix.com/en/article/wix-bookings-editing-your-staff-members-working-hours",
+    "https://support.wix.com/en/article/wix-stores-adding-and-customizing-product-options",
+    "https://support.wix.com/en/article/accepting-payments-an-overview",
+    "https://support.wix.com/en/article/adding-funds-to-cover-refunds-in-your-wix-payments-account",
+    "https://support.wix.com/en/article/refunding-customers-in-wix-payments",
+    "https://support.wix.com/en/article/cms-controlling-live-site-item-visibility-from-your-collection",
+    "https://support.wix.com/en/article/cms-formerly-content-manager-managing-your-collections"
+   ]
+  },
+  "now": {
+   "answer": "The **Wix app** lets you manage your business and communicate with members from your mobile device. [Source: https://support.wix.com/en/article/getting-started-with-wix]\n\nYou can:\n- **Manage invoices:** Review, edit, duplicate, resend or share invoices, record payments, and charge customers’ cards. Some actions, such as printing or deleting invoices, require your dashboard. [Source: https://support.wix.com/en/article/wix-invoices-managing-your-invoices-in-the-wix-owner-app]\n- **Manage your store:** Create product categories and add products to them, plus manage inventory for products and variants. [Source: https://support.wix.com/en/article/wix-stores-creating-and-managing-categories-using-the-wix-owner-app] [Source: https://support.wix.com/en/article/wix-stores-managing-inventory-using-the-wix-app]\n- **Stay on top of messages:** Get mobile notifications for new inbox or chat messages so you can respond on the go. [Source: https://support.wix.com/en/article/wix-inbox-managing-your-notification-settings]\n- **Update staff availability:** Change staff members’ working hours for Wix Bookings. [Source: https://support.wix.com/en/article/wix-bookings-editing-your-staff-members-working-hours]\n- **Issue refunds:** Refund customers through your Wix Payments account. [Source: https://support.wix.com/en/article/refunding-customers-in-wix-payments]\n- **Update CMS content:** Edit your collection content on the go. [Source: https://support.wix.com/en/article/cms-formerly-content-manager-managing-your-collections]",
+   "pages": [
+    "https://support.wix.com/en/article/getting-started-with-wix",
+    "https://support.wix.com/en/article/wix-invoices-managing-your-invoices-in-the-wix-owner-app",
+    "https://support.wix.com/en/article/wix-bookings-about-wix-bookings",
+    "https://support.wix.com/en/article/wix-editor-getting-started-with-the-wix-editor"
+   ],
+   "facts": 14,
+   "facts_from": [
+    "https://support.wix.com/en/article/wix-stores-creating-and-managing-categories-using-the-wix-owner-app",
+    "https://support.wix.com/en/article/wix-stores-managing-inventory-using-the-wix-app",
+    "https://support.wix.com/en/article/wix-mobile-pos-setting-up-a-point-of-sale-with-square",
+    "https://support.wix.com/en/article/wix-inbox-managing-your-notification-settings",
+    "https://support.wix.com/en/article/pricing-plans-creating-a-free-plan",
+    "https://support.wix.com/en/article/wix-bookings-editing-your-staff-members-working-hours",
+    "https://support.wix.com/en/article/wix-stores-adding-and-customizing-product-options",
+    "https://support.wix.com/en/article/accepting-payments-an-overview",
+    "https://support.wix.com/en/article/adding-funds-to-cover-refunds-in-your-wix-payments-account",
+    "https://support.wix.com/en/article/refunding-customers-in-wix-payments",
+    "https://support.wix.com/en/article/cms-controlling-live-site-item-visibility-from-your-collection",
+    "https://support.wix.com/en/article/cms-formerly-content-manager-managing-your-collections"
+   ]
+  },
+  "question_only": {
+   "facts_from": [
+    "https://support.wix.com/en/article/wix-stores-creating-and-managing-categories-using-the-wix-owner-app",
+    "https://support.wix.com/en/article/wix-stores-managing-inventory-using-the-wix-app",
+    "https://support.wix.com/en/article/wix-mobile-pos-setting-up-a-point-of-sale-with-square",
+    "https://support.wix.com/en/article/wix-inbox-managing-your-notification-settings",
+    "https://support.wix.com/en/article/pricing-plans-creating-a-free-plan",
+    "https://support.wix.com/en/article/wix-bookings-editing-your-staff-members-working-hours",
+    "https://support.wix.com/en/article/wix-stores-adding-and-customizing-product-options",
+    "https://support.wix.com/en/article/accepting-payments-an-overview",
+    "https://support.wix.com/en/article/adding-funds-to-cover-refunds-in-your-wix-payments-account",
+    "https://support.wix.com/en/article/refunding-customers-in-wix-payments",
+    "https://support.wix.com/en/article/cms-controlling-live-site-item-visibility-from-your-collection",
+    "https://support.wix.com/en/article/cms-formerly-content-manager-managing-your-collections"
+   ]
+  }
+ },
+ {
+  "question": "What can I do with Wix Bookings?",
+  "no_facts": {
+   "answer": "Wix Bookings lets clients book and pay for services online, including appointments, classes, workshops, courses, and private sessions—online or in person. You can add it for free, but you need to upgrade to a plan that supports Wix Bookings to accept bookings. [Source: https://support.wix.com/en/article/wix-bookings-about-wix-bookings]\n\nWith Wix Bookings, you can:\n- **Accept online and offline payments**, such as credit cards, PayPal, or in-person payments.\n- **Sell membership plans and packages** for appointments and classes—not courses.\n- **Offer services at multiple locations.**\n- **Manage your calendar**, schedule sessions, cancel bookings, and sync your personal calendar.\n- **Customize booking forms** to collect client details before sessions.\n- **Send automatic email or SMS reminders** 24 hours before sessions.\n- **View clients’ past bookings**, including payment and attendance information.  \n[Source: https://support.wix.com/en/article/wix-bookings-about-wix-bookings]\n\nOn a free site, you can display your services without allowing bookings. [Source: https://support.wix.com/en/article/wix-bookings-upgrading-wix-bookings-to-a-business-premium-plan]",
+   "pages": [
+    "https://support.wix.com/en/article/wix-bookings-about-wix-bookings",
+    "https://support.wix.com/en/article/wix-bookings-creating-and-setting-up-your-booking-forms",
+    "https://support.wix.com/en/article/wix-bookings-upgrading-wix-bookings-to-a-business-premium-plan",
+    "https://support.wix.com/en/article/wix-bookings-customizing-booking-form-fields"
+   ],
+   "facts": 0,
+   "facts_from": []
+  },
+  "before": {
+   "answer": "Wix Bookings lets clients book and pay for your services online, including appointments, classes, workshops, courses, and private sessions—online or in person. You can add it for free, but you need to upgrade your site to accept bookings and online payments. [Source: https://support.wix.com/en/article/wix-bookings-about-wix-bookings]\n\nWith Wix Bookings, you can:\n- **Accept payments** online or in person.\n- **Sell memberships and packages** for appointments and classes—not courses.\n- **Offer services at multiple locations.**\n- **Manage your booking calendar** and sync your personal calendar to avoid scheduling conflicts.\n- **Customize booking forms** to collect client details before sessions.\n- **Send automatic email and SMS reminders** 24 hours before a session.\n- **Review clients’ past bookings**, including payment and attendance information.  \n[Source: https://support.wix.com/en/article/wix-bookings-about-wix-bookings]",
+   "pages": [
+    "https://support.wix.com/en/article/wix-bookings-about-wix-bookings",
+    "https://support.wix.com/en/article/wix-bookings-creating-and-setting-up-your-booking-forms",
+    "https://support.wix.com/en/article/wix-bookings-upgrading-wix-bookings-to-a-business-premium-plan",
+    "https://support.wix.com/en/article/wix-bookings-customizing-booking-form-fields"
+   ],
+   "facts": 13,
+   "facts_from": [
+    "https://support.wix.com/en/article/wix-bookings-blocking-off-time-in-your-calendar",
+    "https://support.wix.com/en/article/wix-editor-adding-a-calendar",
+    "https://support.wix.com/en/article/wix-bookings-managing-your-outbound-client-emails",
+    "https://support.wix.com/en/article/wix-bookings-editing-your-staff-members-working-hours",
+    "https://support.wix.com/en/article/adding-policies-terms-conditions-to-your-sites-footer",
+    "https://support.wix.com/en/article/requiring-customers-to-sign-up-before-making-purchases",
+    "https://support.wix.com/en/article/getting-an-overview-of-your-transactions",
+    "https://support.wix.com/en/article/previewing-the-checkout-process-1420066",
+    "https://support.wix.com/en/article/wix-editor-deleting-something-from-your-site",
+    "https://support.wix.com/en/article/wix-mobile-pos-printing-receipts"
+   ]
+  },
+  "now": {
+   "answer": "Wix Bookings lets clients book and pay for services online, including appointments, classes, workshops, courses, and private sessions—online or in person. You can add it for free, but you need to upgrade your site to accept bookings. [Source: https://support.wix.com/en/article/wix-bookings-about-wix-bookings]\n\nWith Wix Bookings, you can:\n- **Accept online and in-person payments**, including credit cards and PayPal.\n- **Sell memberships and packages** for appointments and classes—not courses.\n- **Offer services at multiple locations.**\n- **Manage your calendar**, schedule sessions, cancel bookings, and sync your personal calendar to help avoid conflicts.\n- **Customize booking forms** to collect information such as allergies, injuries, or other client needs.\n- **Send automatic email and SMS reminders** 24 hours before sessions.\n- **View clients’ past bookings**, payment details, and attendance information.  \n[Source: https://support.wix.com/en/article/wix-bookings-about-wix-bookings]",
+   "pages": [
+    "https://support.wix.com/en/article/wix-bookings-about-wix-bookings",
+    "https://support.wix.com/en/article/wix-bookings-creating-and-setting-up-your-booking-forms",
+    "https://support.wix.com/en/article/wix-bookings-upgrading-wix-bookings-to-a-business-premium-plan",
+    "https://support.wix.com/en/article/wix-bookings-customizing-booking-form-fields"
+   ],
+   "facts": 25,
+   "facts_from": [
+    "https://support.wix.com/en/article/wix-bookings-blocking-off-time-in-your-calendar",
+    "https://support.wix.com/en/article/wix-editor-adding-a-calendar",
+    "https://support.wix.com/en/article/wix-bookings-managing-your-outbound-client-emails",
+    "https://support.wix.com/en/article/wix-bookings-editing-your-staff-members-working-hours",
+    "https://support.wix.com/en/article/adding-policies-terms-conditions-to-your-sites-footer",
+    "https://support.wix.com/en/article/requiring-customers-to-sign-up-before-making-purchases",
+    "https://support.wix.com/en/article/getting-an-overview-of-your-transactions",
+    "https://support.wix.com/en/article/previewing-the-checkout-process-1420066",
+    "https://support.wix.com/en/article/wix-editor-deleting-something-from-your-site",
+    "https://support.wix.com/en/article/wix-mobile-pos-printing-receipts",
+    "https://support.wix.com/en/article/about-marketing-integrations",
+    "https://support.wix.com/en/article/purchasing-a-domain-from-wix-3133977",
+    "https://support.wix.com/en/article/connecting-a-facebook-pixel-and-the-conversions-api-to-your-wix-site-7351813",
+    "https://support.wix.com/en/article/wix-editor-changing-your-page-url",
+    "https://support.wix.com/en/article/repurchasing-a-premium-plan-canceled-due-to-payment-issues",
+    "https://support.wix.com/en/article/getting-started-with-wix",
+    "https://support.wix.com/en/article/accepting-payments-an-overview",
+    "https://support.wix.com/en/article/wix-events-changing-your-currency",
+    "https://support.wix.com/en/article/wix-mobile-pos-setting-up-a-point-of-sale-with-square"
+   ]
+  },
+  "question_only": {
+   "facts_from": [
+    "https://support.wix.com/en/article/wix-bookings-blocking-off-time-in-your-calendar",
+    "https://support.wix.com/en/article/wix-editor-adding-a-calendar",
+    "https://support.wix.com/en/article/wix-bookings-managing-your-outbound-client-emails",
+    "https://support.wix.com/en/article/wix-bookings-editing-your-staff-members-working-hours",
+    "https://support.wix.com/en/article/adding-policies-terms-conditions-to-your-sites-footer",
+    "https://support.wix.com/en/article/requiring-customers-to-sign-up-before-making-purchases",
+    "https://support.wix.com/en/article/getting-an-overview-of-your-transactions",
+    "https://support.wix.com/en/article/previewing-the-checkout-process-1420066",
+    "https://support.wix.com/en/article/wix-editor-deleting-something-from-your-site",
+    "https://support.wix.com/en/article/wix-mobile-pos-printing-receipts",
+    "https://support.wix.com/en/article/about-marketing-integrations",
+    "https://support.wix.com/en/article/purchasing-a-domain-from-wix-3133977",
+    "https://support.wix.com/en/article/connecting-a-facebook-pixel-and-the-conversions-api-to-your-wix-site-7351813",
+    "https://support.wix.com/en/article/wix-editor-changing-your-page-url",
+    "https://support.wix.com/en/article/assigning-a-premium-plan-to-a-different-site-in-your-wix-account"
+   ]
+  }
+ },
+ {
+  "question": "What can I do with a Premium plan?",
+  "no_facts": {
+   "answer": "A Wix Premium plan lets you connect a domain and remove Wix ads from your site. Other features depend on the plan you choose. [Source: https://support.wix.com/en/article/assigning-a-premium-plan-to-a-different-site-in-your-wix-account]\n\nIf you use **Wix Bookings**, a compatible site plan lets clients book services and allows you to accept payments. Not all site plans support Wix Bookings. [Source: https://support.wix.com/en/article/wix-bookings-upgrading-wix-bookings-to-a-business-premium-plan]\n\nFor more email marketing features, you can upgrade your **Email Marketing plan**, choosing based on your monthly email volume and the additional features you need. [Source: https://support.wix.com/en/article/email-marketing-upgrading-your-email-marketing-plan]\n\nThe supplied pages don’t include a full comparison of Premium plan features. What would you like to do with your site?",
+   "pages": [
+    "https://support.wix.com/en/article/email-marketing-upgrading-your-email-marketing-plan",
+    "https://support.wix.com/en/article/wix-bookings-upgrading-wix-bookings-to-a-business-premium-plan",
+    "https://support.wix.com/en/article/assigning-a-premium-plan-to-a-different-site-in-your-wix-account",
+    "https://support.wix.com/en/article/canceling-a-wix-premium-plan"
+   ],
+   "facts": 0,
+   "facts_from": []
+  },
+  "before": {
+   "answer": "A **Wix Premium plan** lets you connect your own domain and remove Wix ads from your site. The other features available depend on the plan you choose. [Source: https://support.wix.com/en/article/getting-started-with-wix] [Source: https://support.wix.com/en/article/wix-bookings-upgrading-wix-bookings-to-a-business-premium-plan]\n\nYou can also:\n- **Accept service bookings and payments** with a plan that supports Wix Bookings—not all site plans do. [Source: https://support.wix.com/en/article/wix-bookings-upgrading-wix-bookings-to-a-business-premium-plan]\n- **Connect to Google Search Console**, provided you also have a domain connected to your site. [Source: https://support.wix.com/en/article/enabling-search-engines-like-google-to-index-your-site]\n- **Offer a file-download link through a subscribe form.** [Source: https://support.wix.com/en/article/wix-forms-adding-and-setting-up-a-subscribe-form]\n\nYou can reassign your Premium plan to another site in your Wix account, but the original site loses its Premium features. Moving it to a Wix Studio or Editor X site requires upgrading to a Wix Studio plan. [Source: https://support.wix.com/en/article/assigning-a-premium-plan-to-a-different-site-in-your-wix-account]",
+   "pages": [
+    "https://support.wix.com/en/article/email-marketing-upgrading-your-email-marketing-plan",
+    "https://support.wix.com/en/article/wix-bookings-upgrading-wix-bookings-to-a-business-premium-plan",
+    "https://support.wix.com/en/article/assigning-a-premium-plan-to-a-different-site-in-your-wix-account",
+    "https://support.wix.com/en/article/canceling-a-wix-premium-plan"
+   ],
+   "facts": 7,
+   "facts_from": [
+    "https://support.wix.com/en/article/changing-the-subscription-period-of-your-premium-plan",
+    "https://support.wix.com/en/article/wix-editor-getting-a-new-template-for-your-site",
+    "https://support.wix.com/en/article/getting-started-with-wix",
+    "https://support.wix.com/en/article/enabling-search-engines-like-google-to-index-your-site",
+    "https://support.wix.com/en/article/wix-forms-adding-and-setting-up-a-subscribe-form",
+    "https://support.wix.com/en/article/managing-invoices-paid-for-wix-services"
+   ]
+  },
+  "now": {
+   "answer": "A Wix Premium plan lets you **connect your own domain and remove Wix ads** from your site. [Source: https://support.wix.com/en/article/getting-started-with-wix]\n\nDepending on the plan you choose, you can also:\n- **Let clients book services and accept payments** with a plan that supports Wix Bookings. [Source: https://support.wix.com/en/article/wix-bookings-upgrading-wix-bookings-to-a-business-premium-plan]\n- **Connect to Google Search Console**, provided you also have a domain connected to your site. [Source: https://support.wix.com/en/article/enabling-search-engines-like-google-to-index-your-site]\n- **Show a file-download link** with a Wix Forms subscribe form. [Source: https://support.wix.com/en/article/wix-forms-adding-and-setting-up-a-subscribe-form]\n\nA Premium plan applies to one site—you need a separate plan for Premium features on a second site. You can reassign an existing plan, but the original site then loses its Premium features. [Source: https://support.wix.com/en/article/managing-multiple-sites-under-one-account] [Source: https://support.wix.com/en/article/assigning-a-premium-plan-to-a-different-site-in-your-wix-account]",
+   "pages": [
+    "https://support.wix.com/en/article/email-marketing-upgrading-your-email-marketing-plan",
+    "https://support.wix.com/en/article/wix-bookings-upgrading-wix-bookings-to-a-business-premium-plan",
+    "https://support.wix.com/en/article/assigning-a-premium-plan-to-a-different-site-in-your-wix-account",
+    "https://support.wix.com/en/article/canceling-a-wix-premium-plan"
+   ],
+   "facts": 9,
+   "facts_from": [
+    "https://support.wix.com/en/article/changing-the-subscription-period-of-your-premium-plan",
+    "https://support.wix.com/en/article/wix-editor-getting-a-new-template-for-your-site",
+    "https://support.wix.com/en/article/managing-multiple-sites-under-one-account",
+    "https://support.wix.com/en/article/getting-started-with-wix",
+    "https://support.wix.com/en/article/enabling-search-engines-like-google-to-index-your-site",
+    "https://support.wix.com/en/article/wix-forms-adding-and-setting-up-a-subscribe-form",
+    "https://support.wix.com/en/article/managing-invoices-paid-for-wix-services",
+    "https://support.wix.com/en/article/requesting-a-refund-for-a-premium-plan"
+   ]
+  },
+  "question_only": {
+   "facts_from": [
+    "https://support.wix.com/en/article/changing-the-subscription-period-of-your-premium-plan",
+    "https://support.wix.com/en/article/wix-editor-getting-a-new-template-for-your-site",
+    "https://support.wix.com/en/article/getting-started-with-wix",
+    "https://support.wix.com/en/article/enabling-search-engines-like-google-to-index-your-site",
+    "https://support.wix.com/en/article/wix-forms-adding-and-setting-up-a-subscribe-form",
+    "https://support.wix.com/en/article/managing-invoices-paid-for-wix-services"
+   ]
+  }
+ },
+ {
+  "question": "What can I do with the CMS?",
+  "no_facts": {
+   "answer": "Wix CMS (Content Management System) lets you store, manage, and update your site content in collections. You can also create dynamic pages that automatically display collection content using a single design layout. [Source: https://support.wix.com/en/article/getting-started-with-wix]\n\nWith the CMS, you can:\n- **Organize content:** Add and edit items and fields for text, images, videos, documents, addresses, and more.\n- **Display content on your site:** Connect page elements to collections through datasets.\n- **Collect visitor input:** Use datasets to capture user inputs in your collections.\n- **Manage access:** Choose who can view, add, update, or delete content.\n- **Work efficiently:** Import and export CSV files, sort and filter collection views, and translate content with Wix Multilingual. Collection-view filters do not filter content on your live site; use dataset filters for that.  \n[Source: https://support.wix.com/en/article/cms-formerly-content-manager-managing-your-collections]\n\nTo explore your content:\n1. Go to **CMS** in your site's dashboard.\n2. Click the relevant collection.  \n[Source: https://support.wix.com/en/article/cms-formerly-content-manager-managing-your-collections]",
+   "pages": [
+    "https://support.wix.com/en/article/cms-formerly-content-manager-deleting-items-in-a-collection",
+    "https://support.wix.com/en/article/getting-started-with-wix",
+    "https://support.wix.com/en/article/cms-formerly-content-manager-managing-your-collections",
+    "https://support.wix.com/en/article/wix-editor-getting-started-with-the-wix-editor"
+   ],
+   "facts": 0,
+   "facts_from": []
+  },
+  "before": {
+   "answer": "Wix CMS (Content Management System) lets you store, organize, and update your site’s content in collections. You can use dynamic pages to display that content automatically with a single design layout. [Source: https://support.wix.com/en/article/getting-started-with-wix]\n\nWith CMS, you can:\n- **Manage content:** Add, edit, or delete items and fields, including text, images, videos, documents, and more.\n- **Connect content to your site:** Use datasets to display collection content in page elements or capture visitor input.\n- **Organize your collections:** Sort and filter items, create custom views, and mirror item order on your live site.\n- **Control access:** Choose who can view, add, update, or delete collection content.\n- **Import and export content:** Upload items from a CSV file or export your collection to CSV.  \n[Source: https://support.wix.com/en/article/cms-formerly-content-manager-managing-your-collections]\n\nTo get started:\n1. Go to **CMS** in your site's dashboard. Alternatively, click **CMS** in your editor, then **Your Collections**.\n2. Click the relevant collection to manage its content.  \n[Source: https://support.wix.com/en/article/cms-formerly-content-manager-managing-your-collections]",
+   "pages": [
+    "https://support.wix.com/en/article/cms-formerly-content-manager-deleting-items-in-a-collection",
+    "https://support.wix.com/en/article/getting-started-with-wix",
+    "https://support.wix.com/en/article/cms-formerly-content-manager-managing-your-collections",
+    "https://support.wix.com/en/article/wix-editor-getting-started-with-the-wix-editor"
+   ],
+   "facts": 4,
+   "facts_from": [
+    "https://support.wix.com/en/article/cms-formerly-content-manager-hiding-sorting-and-filtering-fields-in-your-collection-view",
+    "https://support.wix.com/en/article/cms-controlling-live-site-item-visibility-from-your-collection"
+   ]
+  },
+  "now": {
+   "answer": "Wix CMS (Content Management System) lets you store, manage, and update your site’s content in collections, then display it on your site. You can create dynamic pages that show different collection items using one design layout. [Source: https://support.wix.com/en/article/getting-started-with-wix]\n\nWith the CMS, you can:\n- **Organize content:** Add and edit items with fields for text, images, videos, documents, dates, and more.\n- **Connect content to your site:** Use datasets to connect collection fields to page elements, display content, and capture visitor inputs.\n- **Manage what visitors see:** Sort and filter content through datasets, or mirror your collection’s item order on your site.\n- **Control access:** Set who can view, add, update, or delete collection content.\n- **Import and export content:** Import items from a CSV file or export a collection to CSV.  \n[Source: https://support.wix.com/en/article/cms-formerly-content-manager-managing-your-collections]\n\nTo get started:\n1. Go to **CMS** in your site’s dashboard.\n2. Click the relevant collection.\n3. Click **+ Add Item** to add content, or **Manage Fields** to customize its fields.  \n[Source: https://support.wix.com/en/article/cms-formerly-content-manager-managing-your-collections]",
+   "pages": [
+    "https://support.wix.com/en/article/cms-formerly-content-manager-deleting-items-in-a-collection",
+    "https://support.wix.com/en/article/getting-started-with-wix",
+    "https://support.wix.com/en/article/cms-formerly-content-manager-managing-your-collections",
+    "https://support.wix.com/en/article/wix-editor-getting-started-with-the-wix-editor"
+   ],
+   "facts": 25,
+   "facts_from": [
+    "https://support.wix.com/en/article/cms-accessing-and-syncing-your-sandbox-and-live-collections",
+    "https://support.wix.com/en/article/cms-formerly-content-manager-backing-up-your-collections",
+    "https://support.wix.com/en/article/cms-formerly-content-manager-hiding-sorting-and-filtering-fields-in-your-collection-view",
+    "https://support.wix.com/en/article/cms-controlling-live-site-item-visibility-from-your-collection",
+    "https://support.wix.com/en/article/cms-formerly-content-manager-troubleshooting-dynamic-pages-issues",
+    "https://support.wix.com/en/article/cms-formerly-content-manager-restoring-a-deleted-collection",
+    "https://support.wix.com/en/article/wix-stores-customizing-your-product-page"
+   ]
+  },
+  "question_only": {
+   "facts_from": [
+    "https://support.wix.com/en/article/cms-accessing-and-syncing-your-sandbox-and-live-collections",
+    "https://support.wix.com/en/article/cms-formerly-content-manager-backing-up-your-collections",
+    "https://support.wix.com/en/article/cms-formerly-content-manager-hiding-sorting-and-filtering-fields-in-your-collection-view",
+    "https://support.wix.com/en/article/cms-controlling-live-site-item-visibility-from-your-collection",
+    "https://support.wix.com/en/article/cms-formerly-content-manager-troubleshooting-dynamic-pages-issues",
+    "https://support.wix.com/en/article/cms-formerly-content-manager-restoring-a-deleted-collection"
+   ]
+  }
+ },
+ {
+  "question": "What can I do in the Accept Payments tab?",
+  "no_facts": {
+   "answer": "The **Accept Payments** tab in your site's dashboard is where you set up payment providers so customers can pay through your site. You need a Premium or Studio plan that supports payments, and available providers and payment methods depend on your location. [Source: https://support.wix.com/en/article/accepting-payments-an-overview]\n\nYou can:\n- **Get started with Wix Payments:** Select **Accept Credit/Debit Cards with Wix**. Wix Payments is only available in supported countries. [Source: https://support.wix.com/en/article/about-wix-payments]\n- **Manage an existing Wix Payments account:** Click **Manage** next to Wix Payments to update personal details, business details, or bank account information. [Source: https://support.wix.com/en/article/wix-retail-pos-using-wix-payments-as-your-payment-provider]\n\nTo view transactions, check payment statuses, issue supported refunds, or download a payment report, use **Payments** in your dashboard instead. [Source: https://support.wix.com/en/article/getting-an-overview-of-your-transactions]",
+   "pages": [
+    "https://support.wix.com/en/article/getting-an-overview-of-your-transactions",
+    "https://support.wix.com/en/article/accepting-payments-an-overview",
+    "https://support.wix.com/en/article/about-wix-payments",
+    "https://support.wix.com/en/article/wix-retail-pos-using-wix-payments-as-your-payment-provider"
+   ],
+   "facts": 0,
+   "facts_from": []
+  },
+  "before": {
+   "answer": "The **Accept Payments** tab in your site’s dashboard is where you can set up payment acceptance, manage Wix Payments settings, and change your business location to see the providers available there. To accept payments, you need a Premium or Studio plan that supports payments. [Source: https://support.wix.com/en/article/about-wix-payments] [Source: https://support.wix.com/en/article/wix-retail-pos-using-wix-payments-as-your-payment-provider] [Source: https://support.wix.com/en/article/troubleshooting-third-party-provider-connection-issues] [Source: https://support.wix.com/en/article/accepting-payments-an-overview]\n\nYou can:\n- **Set up Wix Payments:** Select **Accept Credit/Debit Cards with Wix**, if Wix Payments is available in your country. [Source: https://support.wix.com/en/article/about-wix-payments]\n- **Manage Wix Payments settings:** Click **Manage** next to Wix Payments to update personal details, business details, or bank account information. [Source: https://support.wix.com/en/article/wix-retail-pos-using-wix-payments-as-your-payment-provider]\n- **Change your business location:** Use the dropdown menu. The payment providers available depend on your location. [Source: https://support.wix.com/en/article/troubleshooting-third-party-provider-connection-issues]\n\nTo view transactions, download payment reports, or issue supported refunds, use **Payments** instead. [Source: https://support.wix.com/en/article/getting-an-overview-of-your-transactions]",
+   "pages": [
+    "https://support.wix.com/en/article/getting-an-overview-of-your-transactions",
+    "https://support.wix.com/en/article/accepting-payments-an-overview",
+    "https://support.wix.com/en/article/about-wix-payments",
+    "https://support.wix.com/en/article/wix-retail-pos-using-wix-payments-as-your-payment-provider"
+   ],
+   "facts": 2,
+   "facts_from": [
+    "https://support.wix.com/en/article/troubleshooting-third-party-provider-connection-issues"
+   ]
+  },
+  "now": {
+   "answer": "The **Accept Payments** tab in your site’s dashboard is where you set up and manage how customers pay you. You can connect or change payment providers, disconnect them, and update your Wix Payments account settings. [Source: https://support.wix.com/en/article/connecting-paypal-as-a-payment-provider] [Source: https://support.wix.com/en/article/changing-your-payment-provider-for-accepting-credit-card-payments] [Source: https://support.wix.com/en/article/disconnecting-a-payment-provider] [Source: https://support.wix.com/en/article/updating-your-wix-payments-account-settings]\n\nYou can also:\n- **Set up Wix Payments:** Select **Accept Credit/Debit Cards with Wix** to get started. Availability depends on your country. [Source: https://support.wix.com/en/article/about-wix-payments]\n- **Update Wix Payments details:** Change personal, business, or bank account information. Changes require Wix to verify your information again. [Source: https://support.wix.com/en/article/updating-your-wix-payments-account-settings]\n- **Change your business location** using the dropdown menu, which affects which payment providers are available. [Source: https://support.wix.com/en/article/troubleshooting-third-party-provider-connection-issues]\n\nTo accept payments, you need a Premium or Studio plan that supports payments. To view transactions, track payment statuses, or issue supported refunds, use **Payments** instead. [Source: https://support.wix.com/en/article/accepting-payments-an-overview] [Source: https://support.wix.com/en/article/getting-an-overview-of-your-transactions]",
+   "pages": [
+    "https://support.wix.com/en/article/getting-an-overview-of-your-transactions",
+    "https://support.wix.com/en/article/accepting-payments-an-overview",
+    "https://support.wix.com/en/article/about-wix-payments",
+    "https://support.wix.com/en/article/wix-retail-pos-using-wix-payments-as-your-payment-provider"
+   ],
+   "facts": 25,
+   "facts_from": [
+    "https://support.wix.com/en/article/completing-your-wix-payments-account-setup",
+    "https://support.wix.com/en/article/connecting-paypal-as-a-payment-provider",
+    "https://support.wix.com/en/article/updating-your-wix-payments-account-settings",
+    "https://support.wix.com/en/article/changing-your-payment-provider-for-accepting-credit-card-payments",
+    "https://support.wix.com/en/article/wix-mobile-pos-setting-up-a-point-of-sale-with-square",
+    "https://support.wix.com/en/article/troubleshooting-issues-for-accepting-payments",
+    "https://support.wix.com/en/article/troubleshooting-third-party-provider-connection-issues",
+    "https://support.wix.com/en/article/disconnecting-a-payment-provider",
+    "https://support.wix.com/en/article/wix-payments-assigning-payments-roles",
+    "https://support.wix.com/en/article/roles-permissions-overview"
+   ]
+  },
+  "question_only": {
+   "facts_from": [
+    "https://support.wix.com/en/article/completing-your-wix-payments-account-setup",
+    "https://support.wix.com/en/article/connecting-paypal-as-a-payment-provider",
+    "https://support.wix.com/en/article/updating-your-wix-payments-account-settings",
+    "https://support.wix.com/en/article/wix-payments-assigning-payments-roles",
+    "https://support.wix.com/en/article/wix-mobile-pos-setting-up-a-point-of-sale-with-sumup",
+    "https://support.wix.com/en/article/changing-your-payment-provider-for-accepting-credit-card-payments",
+    "https://support.wix.com/en/article/wix-mobile-pos-setting-up-a-point-of-sale-with-square",
+    "https://support.wix.com/en/article/troubleshooting-third-party-provider-connection-issues",
+    "https://support.wix.com/en/article/disconnecting-a-payment-provider",
+    "https://support.wix.com/en/article/roles-permissions-overview",
+    "https://support.wix.com/en/article/customizing-the-checkout-page",
+    "https://support.wix.com/en/article/adding-policies-terms-conditions-to-your-sites-footer"
+   ]
+  }
+ },
+ {
+  "question": "What should I know about accepting payments?",
+  "no_facts": {
+   "answer": "To accept payments through your Wix site, you need a **Premium or Studio plan that supports payments**. Your available payment providers and methods depend on your business location. [Source: https://support.wix.com/en/article/accepting-payments-an-overview]\n\nHere are the key things to know:\n\n- **Choose a payment provider.** Wix Payments lets you manage payments, payouts, refunds and chargebacks in one place. It is available only in certain countries; Wix also supports over 70 third-party providers worldwide. [Source: https://support.wix.com/en/article/accepting-payments-an-overview]\n- **Offer suitable payment methods.** Options can include credit/debit cards, PayPal and manual payments, plus digital wallets, buy now, pay later and in-person payments, depending on your provider and location. Subscriptions require a provider that supports recurring payments. [Source: https://support.wix.com/en/article/accepting-payments-an-overview]\n- **Check fees, minimum amounts and payout timing.** Wix Payments charges a processing fee per transaction, and minimum transaction amounts vary by region. After account setup, payouts can be sent daily, weekly or monthly, with another 3–5 business days for funds to appear in your bank account. [Source: https://support.wix.com/en/article/about-wix-payments]\n- **Track payments in your dashboard.** **Payments** shows transaction details and statuses, lets you filter payments and download a CSV report. Manual payments must be marked as paid before they appear. Refunds can be issued there if your provider supports refunds through Wix; otherwise, contact the provider. [Source: https://support.wix.com/en/article/getting-an-overview-of-your-transactions]\n\n**To get started with Wix Payments, if it’s available in your country:**\n\n1. Go to **Accept Payments** in your site's dashboard.\n2. Select **Accept Credit/Debit Cards with Wix**.  \n[Source: https://support.wix.com/en/article/about-wix-payments]",
+   "pages": [
+    "https://support.wix.com/en/article/accepting-payments-an-overview",
+    "https://support.wix.com/en/article/getting-an-overview-of-your-transactions",
+    "https://support.wix.com/en/article/connecting-paypal-as-a-payment-provider",
+    "https://support.wix.com/en/article/about-wix-payments"
+   ],
+   "facts": 0,
+   "facts_from": []
+  },
+  "before": {
+   "answer": "To accept payments through your Wix site, you need a **Premium or Studio plan that supports payments** and a connected payment provider. Your available providers and payment methods depend on your business location. [Source: https://support.wix.com/en/article/accepting-payments-an-overview] [Source: https://support.wix.com/en/article/troubleshooting-issues-for-accepting-payments]\n\n### Getting started\n1. Go to **Accept Payments** in your site's dashboard.\n2. Choose a provider. For Wix Payments, select **Accept Credit/Debit Cards with Wix**. For PayPal, click **Connect** next to PayPal and follow the setup instructions—you’ll need a PayPal Business account. [Source: https://support.wix.com/en/article/about-wix-payments] [Source: https://support.wix.com/en/article/connecting-paypal-as-a-payment-provider]\n\n### Key things to know\n- **Provider options:** Wix Payments lets you manage payments, payouts, refunds, and chargebacks in one place, but isn't available in every country. Wix also supports over 70 third-party providers, and you can add PayPal alongside Wix Payments. [Source: https://support.wix.com/en/article/accepting-payments-an-overview] [Source: https://support.wix.com/en/article/about-wix-payments]\n- **Payment methods:** Depending on your location and provider, you can offer cards, digital wallets, manual payments, installments, recurring payments, and in-person payments. Subscriptions require a provider that supports recurring payments. [Source: https://support.wix.com/en/article/accepting-payments-an-overview]\n- **Currency and minimum amounts:** Your provider’s currency must match your Wix currency. Unsupported currencies or payments below your provider’s minimum amount can cause payments to fail. [Source: https://support.wix.com/en/article/connecting-paypal-as-a-payment-provider]\n- **Fees and payouts:** Wix Payments charges a fee per transaction. Once account setup is complete, you can receive payouts daily, weekly, or monthly; allow 3–5 business days for funds to reach your bank. For third-party provider payouts, contact that provider. [Source: https://support.wix.com/en/article/about-wix-payments] [Source: https://support.wix.com/en/article/getting-an-overview-of-your-transactions]\n- **Tracking payments:** Use **Payments** in your dashboard to view transactions, filter them, download a CSV report, and issue refunds where supported. Manual payments only appear after you mark them as paid. [Source: https://support.wix.com/en/article/getting-an-overview-of-your-transactions]",
+   "pages": [
+    "https://support.wix.com/en/article/accepting-payments-an-overview",
+    "https://support.wix.com/en/article/getting-an-overview-of-your-transactions",
+    "https://support.wix.com/en/article/connecting-paypal-as-a-payment-provider",
+    "https://support.wix.com/en/article/about-wix-payments"
+   ],
+   "facts": 15,
+   "facts_from": [
+    "https://support.wix.com/en/article/troubleshooting-issues-for-accepting-payments",
+    "https://support.wix.com/en/article/wix-payments-verification-process",
+    "https://support.wix.com/en/article/updating-your-wix-payments-account-settings",
+    "https://support.wix.com/en/article/wix-events-changing-your-currency",
+    "https://support.wix.com/en/article/wix-mobile-pos-setting-up-a-point-of-sale-with-square",
+    "https://support.wix.com/en/article/wix-contacts-creating-a-segment",
+    "https://support.wix.com/en/article/wix-retail-pos-using-wix-payments-as-your-payment-provider",
+    "https://support.wix.com/en/article/wix-mobile-pos-setting-up-a-point-of-sale-with-sumup"
+   ]
+  },
+  "now": {
+   "answer": "To accept payments through your Wix site, you need a **Premium or Studio plan that supports payments** and a connected payment provider. Available providers and payment methods depend on your business location. [Source: https://support.wix.com/en/article/accepting-payments-an-overview]\n\nHere are the main things to know:\n\n- **Choose a provider:** Wix Payments lets you manage payments, payouts, refunds and chargebacks in one place. If it’s unavailable in your country—or you prefer another provider—Wix supports over 70 third-party providers. [Source: https://support.wix.com/en/article/accepting-payments-an-overview]\n- **Choose how customers pay:** Options can include credit/debit cards, PayPal, manual payments, digital wallets and buy now, pay later. For subscriptions, choose a provider that supports recurring payments. Availability varies by provider and location. [Source: https://support.wix.com/en/article/accepting-payments-an-overview]\n- **Check currency, fees and minimums:** Your provider account’s currency must match your Wix site’s currency. Fees and minimum transaction amounts depend on your provider and region. [Source: https://support.wix.com/en/article/connecting-paypal-as-a-payment-provider]\n- **Understand payouts:** Your payment provider manages payouts. With Wix Payments, once setup is complete, you can choose daily, weekly or monthly payouts; allow another 3–5 business days for funds to reach your bank account. [Source: https://support.wix.com/en/article/about-wix-payments]\n- **Track payments:** Use **Payments** in your site’s dashboard to view transactions, filter results and download reports. Manual payments must be marked as paid before they appear there. [Source: https://support.wix.com/en/article/getting-an-overview-of-your-transactions]\n\n**To get started with Wix Payments, if available in your country:**\n1. Go to **Accept Payments** in your site’s dashboard.\n2. Select **Accept Credit/Debit Cards with Wix**.  \n[Source: https://support.wix.com/en/article/about-wix-payments]",
+   "pages": [
+    "https://support.wix.com/en/article/accepting-payments-an-overview",
+    "https://support.wix.com/en/article/getting-an-overview-of-your-transactions",
+    "https://support.wix.com/en/article/connecting-paypal-as-a-payment-provider",
+    "https://support.wix.com/en/article/about-wix-payments"
+   ],
+   "facts": 25,
+   "facts_from": [
+    "https://support.wix.com/en/article/troubleshooting-issues-for-accepting-payments",
+    "https://support.wix.com/en/article/wix-mobile-pos-setting-up-a-point-of-sale-with-square",
+    "https://support.wix.com/en/article/wix-payments-verification-process",
+    "https://support.wix.com/en/article/updating-your-wix-payments-account-settings",
+    "https://support.wix.com/en/article/wix-events-changing-your-currency",
+    "https://support.wix.com/en/article/wix-bookings-about-wix-bookings",
+    "https://support.wix.com/en/article/wix-mobile-pos-setting-up-a-point-of-sale-with-sumup",
+    "https://support.wix.com/en/article/wix-payments-assigning-payments-roles",
+    "https://support.wix.com/en/article/troubleshooting-third-party-provider-connection-issues",
+    "https://support.wix.com/en/article/previewing-the-checkout-process-1420066",
+    "https://support.wix.com/en/article/connecting-a-facebook-pixel-and-the-conversions-api-to-your-wix-site-7351813",
+    "https://support.wix.com/en/article/wix-contacts-creating-a-segment",
+    "https://support.wix.com/en/article/about-marketing-integrations",
+    "https://support.wix.com/en/article/purchasing-a-domain-from-wix-3133977",
+    "https://support.wix.com/en/article/repurchasing-a-premium-plan-canceled-due-to-payment-issues",
+    "https://support.wix.com/en/article/wix-editor-changing-your-page-url",
+    "https://support.wix.com/en/article/changing-your-payment-provider-for-accepting-credit-card-payments"
+   ]
+  },
+  "question_only": {
+   "facts_from": [
+    "https://support.wix.com/en/article/troubleshooting-issues-for-accepting-payments",
+    "https://support.wix.com/en/article/changing-your-payment-provider-for-accepting-credit-card-payments",
+    "https://support.wix.com/en/article/wix-payments-verification-process",
+    "https://support.wix.com/en/article/updating-your-wix-payments-account-settings",
+    "https://support.wix.com/en/article/wix-events-changing-your-currency",
+    "https://support.wix.com/en/article/wix-bookings-about-wix-bookings",
+    "https://support.wix.com/en/article/wix-mobile-pos-setting-up-a-point-of-sale-with-square",
+    "https://support.wix.com/en/article/connecting-a-facebook-pixel-and-the-conversions-api-to-your-wix-site-7351813",
+    "https://support.wix.com/en/article/wix-contacts-creating-a-segment",
+    "https://support.wix.com/en/article/about-marketing-integrations",
+    "https://support.wix.com/en/article/purchasing-a-domain-from-wix-3133977",
+    "https://support.wix.com/en/article/wix-editor-changing-your-page-url",
+    "https://support.wix.com/en/article/wix-retail-pos-using-wix-payments-as-your-payment-provider",
+    "https://support.wix.com/en/article/wix-mobile-pos-setting-up-a-point-of-sale-with-sumup"
+   ]
+  }
+ }
+]

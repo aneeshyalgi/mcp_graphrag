@@ -1,0 +1,76 @@
+{
+ "old": [
+  {
+   "calls": 1,
+   "input": 3054,
+   "cached": 0,
+   "written": 3051,
+   "output": 928
+  },
+  {
+   "calls": 1,
+   "input": 2147,
+   "cached": 0,
+   "written": 0,
+   "output": 1089
+  },
+  {
+   "calls": 1,
+   "input": 1427,
+   "cached": 0,
+   "written": 1424,
+   "output": 204
+  },
+  {
+   "calls": 1,
+   "input": 2206,
+   "cached": 0,
+   "written": 2203,
+   "output": 847
+  },
+  {
+   "calls": 1,
+   "input": 2577,
+   "cached": 0,
+   "written": 2574,
+   "output": 916
+  }
+ ],
+ "new": [
+  {
+   "calls": 1,
+   "input": 3058,
+   "cached": 0,
+   "written": 1304,
+   "output": 956
+  },
+  {
+   "calls": 1,
+   "input": 2151,
+   "cached": 1304,
+   "written": 0,
+   "output": 852
+  },
+  {
+   "calls": 1,
+   "input": 1431,
+   "cached": 1304,
+   "written": 0,
+   "output": 208
+  },
+  {
+   "calls": 1,
+   "input": 2210,
+   "cached": 1304,
+   "written": 0,
+   "output": 806
+  },
+  {
+   "calls": 1,
+   "input": 2581,
+   "cached": 1304,
+   "written": 0,
+   "output": 690
+  }
+ ]
+}

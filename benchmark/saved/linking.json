@@ -1,0 +1,22 @@
+{
+ "threshold": 0.85,
+ "seconds": 116.8,
+ "tokens": {
+  "calls": 2502,
+  "input": 6262897,
+  "cached": 2942352,
+  "written": 0,
+  "output": 0
+ },
+ "graph": {
+  "Page": 209,
+  "Section": 656,
+  "Entity": 2246,
+  "Resource": 839,
+  "LINKS_TO": 1619,
+  "IN_SECTION": 143,
+  "HAS_SECTION": 627,
+  "MENTIONS": 3025,
+  "FACT": 2006
+ }
+}

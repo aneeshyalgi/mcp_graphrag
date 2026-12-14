@@ -1,0 +1,47 @@
+{
+ "recorded": "2026-12-14 with Claude Code 2.1.346 in the project folder: claude -p, with the three tools of the server allowed",
+ "model": "claude-opus-5-5",
+ "question": "What can I do with the CMS in Wix?",
+ "calls": [
+  "search_pages",
+  "look_up_facts"
+ ],
+ "seconds": 15,
+ "pages": [
+  "https://support.wix.com/en/article/getting-started-with-wix",
+  "https://support.wix.com/en/article/wix-editor-getting-started-with-the-wix-editor",
+  "https://support.wix.com/en/article/wix-stores-about-wix-stores",
+  "https://support.wix.com/en/article/wix-blog-adding-and-setting-up-your-blog"
+ ],
+ "entities": "CMS (1.00), CMS collection content (0.94), translating CMS collection content (0.73), adding CMS to site (0.64), CMS panel (0.62)",
+ "facts": 45,
+ "facts_from": [
+  "https://support.wix.com/en/article/getting-started-with-wix",
+  "https://support.wix.com/en/article/cms-formerly-content-manager-managing-your-collections",
+  "https://support.wix.com/en/article/cms-accessing-and-syncing-your-sandbox-and-live-collections",
+  "https://support.wix.com/en/article/cms-controlling-live-site-item-visibility-from-your-collection",
+  "https://support.wix.com/en/article/cms-setting-up-a-dynamic-item-page",
+  "https://support.wix.com/en/article/cms-formerly-content-manager-hiding-sorting-and-filtering-fields-in-your-collection-view",
+  "https://support.wix.com/en/article/cms-formerly-content-manager-deleting-items-in-a-collection",
+  "https://support.wix.com/en/article/cms-formerly-content-manager-troubleshooting-dynamic-pages-issues",
+  "https://support.wix.com/en/article/cms-formerly-content-manager-restoring-a-deleted-collection",
+  "https://support.wix.com/en/article/cms-formerly-content-manager-backing-up-your-collections",
+  "https://support.wix.com/en/article/wix-blog-adding-and-setting-up-your-blog",
+  "https://support.wix.com/en/article/managing-multiple-sites-under-one-account",
+  "https://support.wix.com/en/article/wix-stores-customizing-your-product-page",
+  "https://support.wix.com/en/article/wix-editor-deleting-something-from-your-site",
+  "https://support.wix.com/en/article/wix-blog-deleting-your-blog"
+ ],
+ "linked_pages": [
+  "https://support.wix.com/en/article/getting-started-with-wix",
+  "https://support.wix.com/en/article/cms-formerly-content-manager-managing-your-collections",
+  "https://support.wix.com/en/article/cms-formerly-content-manager-hiding-sorting-and-filtering-fields-in-your-collection-view",
+  "https://support.wix.com/en/article/cms-formerly-content-manager-deleting-items-in-a-collection",
+  "https://support.wix.com/en/article/cms-controlling-live-site-item-visibility-from-your-collection",
+  "https://support.wix.com/en/article/cms-setting-up-a-dynamic-item-page",
+  "https://support.wix.com/en/article/cms-accessing-and-syncing-your-sandbox-and-live-collections",
+  "https://support.wix.com/en/article/cms-formerly-content-manager-restoring-a-deleted-collection",
+  "https://support.wix.com/en/article/cms-formerly-content-manager-backing-up-your-collections"
+ ],
+ "answer": "The CMS (Content Management System) lets you keep your site's content in one place, in tables called **collections**, and show it on your pages. When you change an item in the collection, the pages connected to it can use the new content, so you don't have to edit each page by hand.\n\n**Store and manage content**\n- Create collections to [store, manage and update your site content](https://support.wix.com/en/article/getting-started-with-wix).\n- Work on them from [your site's dashboard or the editor](https://support.wix.com/en/article/cms-formerly-content-manager-managing-your-collections).\n- [Hide, sort and filter fields](https://support.wix.com/en/article/cms-formerly-content-manager-hiding-sorting-and-filtering-fields-in-your-collection-view) in your view of a collection.\n- [Delete items](https://support.wix.com/en/article/cms-formerly-content-manager-deleting-items-in-a-collection) at any time. First check that no dynamic page or other collection uses the item, because those links will break.\n\n**Show content on your site**\n- Connect page elements to your collections through [datasets](https://support.wix.com/en/article/cms-controlling-live-site-item-visibility-from-your-collection), which are the link between an element and a collection.\n- Design one [dynamic item page](https://support.wix.com/en/article/cms-setting-up-a-dynamic-item-page) and get a separate page for every item, with no limit on the number of pages. Each item needs its own unique URL.\n- [Show or hide items, or schedule when they appear](https://support.wix.com/en/article/cms-controlling-live-site-item-visibility-from-your-collection).\n- [Translate collection content](https://support.wix.com/en/article/cms-formerly-content-manager-managing-your-collections) with Wix Multilingual.\n\n**Test changes before they go live**\n- Use the optional [sandbox](https://support.wix.com/en/article/cms-accessing-and-syncing-your-sandbox-and-live-collections), a test copy of a collection, and sync all or only some items to the live version.\n- Syncing can't be undone, and it doesn't carry over deletions. To remove an item completely, delete it in both places.\n\n**Back up and restore**\n- Wix makes [weekly automatic backups](https://support.wix.com/en/article/cms-formerly-content-manager-restoring-a-deleted-collection) when you edit collections, and you can keep [up to 3 manual ones](https://support.wix.com/en/article/cms-formerly-content-manager-backing-up-your-collections).\n- You can restore everything or only specific collections, including deleted ones.\n- Backups don't cover collections that belong to Wix apps such as Stores, Bookings or Events.\n\nThis comes from your GraphRAG server, which covers only part of the Wix help center, so the CMS may do more than is listed here. For most of these pages I saw individual facts, not the full article."
+}

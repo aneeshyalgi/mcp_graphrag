@@ -1,0 +1,7 @@
+ladybug==0.18.3
+huggingface-hub
+langchain
+langchain-openai
+mcp
+openai
+python-dotenv

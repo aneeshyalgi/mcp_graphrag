@@ -1,0 +1,14 @@
+{
+ "questions": 200,
+ "calls": 405,
+ "failed_calls": 0,
+ "same_pages": 200,
+ "all_facts": 200,
+ "facts_missing_for": [],
+ "seconds": {
+  "connect": 2.0,
+  "search_pages": 0.3,
+  "look_up_facts": 0.87,
+  "ask_question": 6.15
+ }
+}

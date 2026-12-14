@@ -1,0 +1,20 @@
+# The OpenAI key
+.env
+
+# Python
+.venv/
+__pycache__/
+
+# Made at the first start: the downloaded dataset and the graph
+data/
+cache/*.lbdb*
+cache/*.tmp
+
+# Not published: the version before (except the part that the benchmark needs), its data and its reports, and the slides
+/previous_version/*
+!/previous_version/retriever.py
+/documentation_areas*.json
+/BENCHMARK*.md
+/EY_logo.png
+*.pptx
+*.pdf
